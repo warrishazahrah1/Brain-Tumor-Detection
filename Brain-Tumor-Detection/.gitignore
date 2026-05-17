@@ -1,0 +1,46 @@
+# python cache
+
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+#Dataset Folders
+dataset/
+datasets/
+data/
+
+# Large model files
+*.h5
+
+
+# VS Code settings
+.vscode/
+
+# Videos
+*.mp4
+
+# PowerPoint files
+*.pptx
+*.ppt
+
+# Images
+*.png
+*.jpg
+*.jpeg
+
+# XML files
+*.xml
+
+# ZIP/RAR files
+*.zip
+
+# CSV datasets
+*.csv
